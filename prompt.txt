@@ -1,0 +1,10 @@
+Write one sentence: a restaurant review of the Moon, as if you had
+just eaten there. The sentence is limited to 240 characters, so the
+whole piece has to land in one breath: a verdict, a complaint, a
+recommendation, the atmosphere, the bill.
+
+The sentence must really be a review of the Moon above all else,
+in a real critic's voice, fully committed to the conceit, turning on
+one fresh comic idea, and built as one well-made sentence.
+
+Output: the single sentence, written to /output/entry.txt.
